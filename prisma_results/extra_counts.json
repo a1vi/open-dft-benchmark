@@ -1,0 +1,29 @@
+{
+ "rule_and_read_exclusions": {
+  "X1": 51832,
+  "X3": 3512,
+  "E3": 118,
+  "X4": 510,
+  "X2": 5313,
+  "E1": 15,
+  "E2": 69,
+  "E5": 13,
+  "E4": 2
+ },
+ "retrieved_by_db": {
+  "OpenAlex": 63484,
+  "arXiv": 10,
+  "IEEE Xplore": 256
+ },
+ "themes": {
+  "ATPG": 55,
+  "other": 14,
+  "ML for test": 68,
+  "in-field/functional self-test": 44,
+  "scan/DFT insertion": 52,
+  "test access/security": 49,
+  "fault simulation": 20,
+  "commercial comparison": 6,
+  "BIST": 34
+ }
+}

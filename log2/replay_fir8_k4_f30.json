@@ -1,0 +1,923 @@
+{
+ "design": "fir8",
+ "k": 4,
+ "chains": 4,
+ "Lmax": 20,
+ "patterns": 6,
+ "frac": 0.3,
+ "fault_free": {
+  "cycles": 146,
+  "checks": 564,
+  "errors": 0
+ },
+ "sampled": 150,
+ "rows": [
+  {
+   "net": "_0047_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0204_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0325_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0185_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0016_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0379_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0387_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0291_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0113_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0328_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0116_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0537_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0026_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0533_",
+   "sa": 1,
+   "predicted": false,
+   "observed": false
+  },
+  {
+   "net": "_0453_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0052_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0230_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0510_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0458_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0479_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0352_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0004_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0466_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0490_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0277_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0517_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0192_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0299_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0012_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0472_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0103_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0075_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0270_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0114_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0416_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0066_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0255_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0511_",
+   "sa": 1,
+   "predicted": false,
+   "observed": false
+  },
+  {
+   "net": "_0382_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0112_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0417_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0141_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0180_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0493_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0528_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0362_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0199_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0332_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0522_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0198_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0322_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0394_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0176_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0482_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0240_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0096_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0365_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0078_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0557_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0531_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0144_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0203_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0267_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0184_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0484_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0440_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0101_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0130_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0426_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0256_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0067_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0084_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0050_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0438_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0454_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0065_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0053_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0083_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0093_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0028_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0228_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0015_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0441_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0002_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0086_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0421_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0153_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0412_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0248_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0179_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0219_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0566_",
+   "sa": 1,
+   "predicted": false,
+   "observed": false
+  },
+  {
+   "net": "_0433_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0315_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0473_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0274_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0500_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0419_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0253_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0244_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0561_",
+   "sa": 0,
+   "predicted": false,
+   "observed": false
+  },
+  {
+   "net": "_0041_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0460_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0059_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0326_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0279_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0094_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0364_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0492_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0154_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0320_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0554_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0308_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0363_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0160_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0499_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0127_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0143_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0276_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0468_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0560_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0119_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0358_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0436_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0312_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0155_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0367_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0057_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0327_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0401_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0467_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0304_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0423_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0555_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0344_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0212_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0035_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0572_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0131_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0118_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0021_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0340_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0437_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0226_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0191_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0345_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0049_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0238_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0193_",
+   "sa": 1,
+   "predicted": true,
+   "observed": true
+  },
+  {
+   "net": "_0105_",
+   "sa": 0,
+   "predicted": true,
+   "observed": true
+  }
+ ],
+ "agree": 150,
+ "n": 150,
+ "pred_det": 146,
+ "obs_det": 146,
+ "pred_det_obs_miss": 0,
+ "pred_undet_obs_det": 0,
+ "t": 9.4
+}

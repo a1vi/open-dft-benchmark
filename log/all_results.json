@@ -1,0 +1,1414 @@
+{
+ "alu8": {
+  "atpg": {
+   "design": "alu8",
+   "n_gates": 135,
+   "n_flops": 28,
+   "n_pi": 20,
+   "n_po": 9,
+   "n_faults": 912,
+   "n_rand_patterns": 8192,
+   "rand_detected": 908,
+   "rand_fc": 0.9956140350877193,
+   "curve": [
+    [
+     1,
+     0.0581140350877193
+    ],
+    [
+     2,
+     0.06907894736842106
+    ],
+    [
+     4,
+     0.20723684210526316
+    ],
+    [
+     8,
+     0.5197368421052632
+    ],
+    [
+     16,
+     0.6600877192982456
+    ],
+    [
+     32,
+     0.7850877192982456
+    ],
+    [
+     64,
+     0.8991228070175439
+    ],
+    [
+     128,
+     0.9418859649122807
+    ],
+    [
+     256,
+     0.9649122807017544
+    ],
+    [
+     512,
+     0.9660087719298246
+    ],
+    [
+     1024,
+     0.9802631578947368
+    ],
+    [
+     2048,
+     0.9956140350877193
+    ],
+    [
+     4096,
+     0.9956140350877193
+    ],
+    [
+     8192,
+     0.9956140350877193
+    ]
+   ],
+   "pat_first_detect": 62,
+   "pat_last_detect": 68,
+   "pat_greedy": 31,
+   "sat_patterns": 0,
+   "sat_detected": 0,
+   "untestable": 4,
+   "final_fc": 0.9956140350877193,
+   "final_tc": 1.0,
+   "total_patterns_compacted": 31,
+   "validated": true,
+   "runtime_s": 1.4
+  },
+  "scan": {
+   "1": {
+    "area_pre": 1412.605,
+    "cells_pre": 163,
+    "flops": 28,
+    "area_replace": 1587.773,
+    "scan_flops": 28,
+    "area_stitch": 1587.773,
+    "cells_post": 163,
+    "stitch_ok": true,
+    "chains": 1,
+    "chain_lens": [
+     28
+    ],
+    "ports": "scan_enable_0,scan_in_0,scan_out_0",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     28
+    ],
+    "shared_scan_out": 0,
+    "cycles_compacted": 927,
+    "cycles_random8192": 237596,
+    "area_overhead_pct": 12.400352540165148
+   },
+   "2": {
+    "area_pre": 1412.605,
+    "cells_pre": 163,
+    "flops": 28,
+    "area_replace": 1587.773,
+    "scan_flops": 28,
+    "area_stitch": 1587.773,
+    "cells_post": 163,
+    "stitch_ok": true,
+    "chains": 2,
+    "chain_lens": [
+     14,
+     14
+    ],
+    "ports": "scan_enable_0,scan_in_0,scan_out_0,scan_in_1,scan_out_1",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     14,
+     14
+    ],
+    "shared_scan_out": 0,
+    "cycles_compacted": 479,
+    "cycles_random8192": 122894,
+    "area_overhead_pct": 12.400352540165148
+   },
+   "4": {
+    "area_pre": 1412.605,
+    "cells_pre": 163,
+    "flops": 28,
+    "area_replace": 1587.773,
+    "scan_flops": 28,
+    "area_stitch": 1587.773,
+    "cells_post": 163,
+    "stitch_ok": true,
+    "chains": 4,
+    "chain_lens": [
+     7,
+     7,
+     7,
+     7
+    ],
+    "ports": "scan_enable_0,scan_in_0,scan_in_1,scan_out_1,scan_in_2,scan_out_2,scan_in_3,scan_out_3",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     7,
+     7,
+     7,
+     7
+    ],
+    "shared_scan_out": 1,
+    "cycles_compacted": 255,
+    "cycles_random8192": 65543,
+    "area_overhead_pct": 12.400352540165148
+   },
+   "8": {
+    "area_pre": 1412.605,
+    "cells_pre": 163,
+    "flops": 28,
+    "area_replace": 1587.773,
+    "scan_flops": 28,
+    "area_stitch": 1587.773,
+    "cells_post": 163,
+    "stitch_ok": true,
+    "chains": 7,
+    "chain_lens": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "ports": "scan_enable_0,scan_in_0,scan_in_1,scan_in_2,scan_out_2,scan_in_3,scan_out_3,scan_in_4,scan_out_4,scan_in_5,scan_out_5,scan_in_6,scan_out_6",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "shared_scan_out": 2,
+    "cycles_compacted": 159,
+    "cycles_random8192": 40964,
+    "area_overhead_pct": 12.400352540165148
+   }
+  }
+ },
+ "mac4": {
+  "atpg": {
+   "design": "mac4",
+   "n_gates": 370,
+   "n_flops": 44,
+   "n_pi": 33,
+   "n_po": 12,
+   "n_faults": 2408,
+   "n_rand_patterns": 8192,
+   "rand_detected": 2408,
+   "rand_fc": 1.0,
+   "curve": [
+    [
+     1,
+     0.03322259136212625
+    ],
+    [
+     2,
+     0.04111295681063123
+    ],
+    [
+     4,
+     0.3911960132890365
+    ],
+    [
+     8,
+     0.7101328903654485
+    ],
+    [
+     16,
+     0.8127076411960132
+    ],
+    [
+     32,
+     0.882890365448505
+    ],
+    [
+     64,
+     0.9460132890365448
+    ],
+    [
+     128,
+     0.9854651162790697
+    ],
+    [
+     256,
+     0.992109634551495
+    ],
+    [
+     512,
+     0.9995847176079734
+    ],
+    [
+     1024,
+     1.0
+    ],
+    [
+     2048,
+     1.0
+    ],
+    [
+     4096,
+     1.0
+    ],
+    [
+     8192,
+     1.0
+    ]
+   ],
+   "pat_first_detect": 61,
+   "pat_last_detect": 69,
+   "pat_greedy": 24,
+   "sat_patterns": 0,
+   "sat_detected": 0,
+   "untestable": 0,
+   "final_fc": 1.0,
+   "final_tc": 1.0,
+   "total_patterns_compacted": 24,
+   "validated": true,
+   "runtime_s": 5.2
+  },
+  "scan": {
+   "1": {
+    "area_pre": 3734.832,
+    "cells_pre": 414,
+    "flops": 44,
+    "area_replace": 4010.096,
+    "scan_flops": 44,
+    "area_stitch": 4010.096,
+    "cells_post": 414,
+    "stitch_ok": true,
+    "chains": 1,
+    "chain_lens": [
+     44
+    ],
+    "ports": "scan_enable_0,scan_in_0",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     44
+    ],
+    "shared_scan_out": 1,
+    "cycles_compacted": 1124,
+    "cycles_random8192": 368684,
+    "area_overhead_pct": 7.370184254606369
+   },
+   "2": {
+    "area_pre": 3734.832,
+    "cells_pre": 414,
+    "flops": 44,
+    "area_replace": 4010.096,
+    "scan_flops": 44,
+    "area_stitch": 4010.096,
+    "cells_post": 414,
+    "stitch_ok": true,
+    "chains": 2,
+    "chain_lens": [
+     22,
+     22
+    ],
+    "ports": "scan_enable_0,scan_in_0,scan_out_0,scan_in_1",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     22,
+     22
+    ],
+    "shared_scan_out": 1,
+    "cycles_compacted": 574,
+    "cycles_random8192": 188438,
+    "area_overhead_pct": 7.370184254606369
+   },
+   "4": {
+    "area_pre": 3734.832,
+    "cells_pre": 414,
+    "flops": 44,
+    "area_replace": 4010.096,
+    "scan_flops": 44,
+    "area_stitch": 4010.096,
+    "cells_post": 414,
+    "stitch_ok": true,
+    "chains": 4,
+    "chain_lens": [
+     11,
+     11,
+     11,
+     11
+    ],
+    "ports": "scan_enable_0,scan_in_0,scan_out_0,scan_in_1,scan_out_1,scan_in_2,scan_in_3",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     11,
+     11,
+     11,
+     11
+    ],
+    "shared_scan_out": 2,
+    "cycles_compacted": 299,
+    "cycles_random8192": 98315,
+    "area_overhead_pct": 7.370184254606369
+   },
+   "8": {
+    "area_pre": 3734.832,
+    "cells_pre": 414,
+    "flops": 44,
+    "area_replace": 4010.096,
+    "scan_flops": 44,
+    "area_stitch": 4010.096,
+    "cells_post": 414,
+    "stitch_ok": true,
+    "chains": 8,
+    "chain_lens": [
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     2
+    ],
+    "ports": "scan_enable_0,scan_in_0,scan_out_0,scan_in_1,scan_out_1,scan_in_2,scan_out_2,scan_in_3,scan_out_3,scan_in_4,scan_out_4,scan_in_5,scan_in_6,scan_in_7",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     2
+    ],
+    "shared_scan_out": 3,
+    "cycles_compacted": 174,
+    "cycles_random8192": 57350,
+    "area_overhead_pct": 7.370184254606369
+   }
+  }
+ },
+ "fir8": {
+  "atpg": {
+   "design": "fir8",
+   "n_gates": 575,
+   "n_flops": 78,
+   "n_pi": 9,
+   "n_po": 16,
+   "n_faults": 4048,
+   "n_rand_patterns": 8192,
+   "rand_detected": 4048,
+   "rand_fc": 1.0,
+   "curve": [
+    [
+     1,
+     0.033102766798418976
+    ],
+    [
+     2,
+     0.04125494071146245
+    ],
+    [
+     4,
+     0.4199604743083004
+    ],
+    [
+     8,
+     0.8043478260869565
+    ],
+    [
+     16,
+     0.9221837944664032
+    ],
+    [
+     32,
+     0.9703557312252964
+    ],
+    [
+     64,
+     0.9938241106719368
+    ],
+    [
+     128,
+     0.9967885375494071
+    ],
+    [
+     256,
+     0.9980237154150198
+    ],
+    [
+     512,
+     1.0
+    ],
+    [
+     1024,
+     1.0
+    ],
+    [
+     2048,
+     1.0
+    ],
+    [
+     4096,
+     1.0
+    ],
+    [
+     8192,
+     1.0
+    ]
+   ],
+   "pat_first_detect": 48,
+   "pat_last_detect": 48,
+   "pat_greedy": 21,
+   "sat_patterns": 0,
+   "sat_detected": 0,
+   "untestable": 0,
+   "final_fc": 1.0,
+   "final_tc": 1.0,
+   "total_patterns_compacted": 21,
+   "validated": true,
+   "runtime_s": 10.4
+  },
+  "scan": {
+   "1": {
+    "area_pre": 7608.547,
+    "cells_pre": 655,
+    "flops": 78,
+    "area_replace": 8096.515,
+    "scan_flops": 78,
+    "area_stitch": 8096.515,
+    "cells_post": 655,
+    "stitch_ok": true,
+    "chains": 1,
+    "chain_lens": [
+     78
+    ],
+    "ports": "scan_enable_0,scan_in_0",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     78
+    ],
+    "shared_scan_out": 1,
+    "cycles_compacted": 1737,
+    "cycles_random8192": 647246,
+    "area_overhead_pct": 6.413419014169207
+   },
+   "2": {
+    "area_pre": 7608.547,
+    "cells_pre": 655,
+    "flops": 78,
+    "area_replace": 8096.515,
+    "scan_flops": 78,
+    "area_stitch": 8096.515,
+    "cells_post": 655,
+    "stitch_ok": true,
+    "chains": 2,
+    "chain_lens": [
+     39,
+     39
+    ],
+    "ports": "scan_enable_0,scan_in_0,scan_out_0,scan_in_1",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     39,
+     39
+    ],
+    "shared_scan_out": 1,
+    "cycles_compacted": 879,
+    "cycles_random8192": 327719,
+    "area_overhead_pct": 6.413419014169207
+   },
+   "4": {
+    "area_pre": 7608.547,
+    "cells_pre": 655,
+    "flops": 78,
+    "area_replace": 8096.515,
+    "scan_flops": 78,
+    "area_stitch": 8096.515,
+    "cells_post": 655,
+    "stitch_ok": true,
+    "chains": 4,
+    "chain_lens": [
+     20,
+     20,
+     20,
+     18
+    ],
+    "ports": "scan_enable_0,scan_in_0,scan_out_0,scan_in_1,scan_out_1,scan_in_2,scan_out_2,scan_in_3",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     20,
+     20,
+     20,
+     18
+    ],
+    "shared_scan_out": 1,
+    "cycles_compacted": 461,
+    "cycles_random8192": 172052,
+    "area_overhead_pct": 6.413419014169207
+   },
+   "8": {
+    "area_pre": 7608.547,
+    "cells_pre": 655,
+    "flops": 78,
+    "area_replace": 8096.515,
+    "scan_flops": 78,
+    "area_stitch": 8096.515,
+    "cells_post": 655,
+    "stitch_ok": true,
+    "chains": 8,
+    "chain_lens": [
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     8
+    ],
+    "ports": "scan_enable_0,scan_in_0,scan_out_0,scan_in_1,scan_out_1,scan_in_2,scan_out_2,scan_in_3,scan_out_3,scan_in_4,scan_out_4,scan_in_5,scan_out_5,scan_in_6,scan_in_7",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     8
+    ],
+    "shared_scan_out": 2,
+    "cycles_compacted": 241,
+    "cycles_random8192": 90122,
+    "area_overhead_pct": 6.413419014169207
+   }
+  }
+ },
+ "crc32": {
+  "atpg": {
+   "design": "crc32",
+   "n_gates": 155,
+   "n_flops": 36,
+   "n_pi": 10,
+   "n_po": 36,
+   "n_faults": 996,
+   "n_rand_patterns": 8192,
+   "rand_detected": 996,
+   "rand_fc": 1.0,
+   "curve": [
+    [
+     1,
+     0.10843373493975904
+    ],
+    [
+     2,
+     0.14558232931726908
+    ],
+    [
+     4,
+     0.3072289156626506
+    ],
+    [
+     8,
+     0.4307228915662651
+    ],
+    [
+     16,
+     0.8594377510040161
+    ],
+    [
+     32,
+     0.9558232931726908
+    ],
+    [
+     64,
+     1.0
+    ],
+    [
+     128,
+     1.0
+    ],
+    [
+     256,
+     1.0
+    ],
+    [
+     512,
+     1.0
+    ],
+    [
+     1024,
+     1.0
+    ],
+    [
+     2048,
+     1.0
+    ],
+    [
+     4096,
+     1.0
+    ],
+    [
+     8192,
+     1.0
+    ]
+   ],
+   "pat_first_detect": 24,
+   "pat_last_detect": 29,
+   "pat_greedy": 13,
+   "sat_patterns": 0,
+   "sat_detected": 0,
+   "untestable": 0,
+   "final_fc": 1.0,
+   "final_tc": 1.0,
+   "total_patterns_compacted": 13,
+   "validated": true,
+   "runtime_s": 2.0
+  },
+  "scan": {
+   "1": {
+    "area_pre": 1836.762,
+    "cells_pre": 191,
+    "flops": 36,
+    "area_replace": 2061.978,
+    "scan_flops": 36,
+    "area_stitch": 2061.978,
+    "cells_post": 191,
+    "stitch_ok": true,
+    "chains": 1,
+    "chain_lens": [
+     36
+    ],
+    "ports": "scan_enable_0,scan_in_0",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     36
+    ],
+    "shared_scan_out": 1,
+    "cycles_compacted": 517,
+    "cycles_random8192": 303140,
+    "area_overhead_pct": 12.261577711211368
+   },
+   "2": {
+    "area_pre": 1836.762,
+    "cells_pre": 191,
+    "flops": 36,
+    "area_replace": 2061.978,
+    "scan_flops": 36,
+    "area_stitch": 2061.978,
+    "cells_post": 191,
+    "stitch_ok": true,
+    "chains": 2,
+    "chain_lens": [
+     18,
+     18
+    ],
+    "ports": "scan_enable_0,scan_in_0,scan_in_1",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     18,
+     18
+    ],
+    "shared_scan_out": 2,
+    "cycles_compacted": 265,
+    "cycles_random8192": 155666,
+    "area_overhead_pct": 12.261577711211368
+   },
+   "4": {
+    "area_pre": 1836.762,
+    "cells_pre": 191,
+    "flops": 36,
+    "area_replace": 2061.978,
+    "scan_flops": 36,
+    "area_stitch": 2061.978,
+    "cells_post": 191,
+    "stitch_ok": true,
+    "chains": 4,
+    "chain_lens": [
+     9,
+     9,
+     9,
+     9
+    ],
+    "ports": "scan_enable_0,scan_in_0,scan_in_1,scan_in_2,scan_in_3",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     9,
+     9,
+     9,
+     9
+    ],
+    "shared_scan_out": 4,
+    "cycles_compacted": 139,
+    "cycles_random8192": 81929,
+    "area_overhead_pct": 12.261577711211368
+   },
+   "8": {
+    "area_pre": 1836.762,
+    "cells_pre": 191,
+    "flops": 36,
+    "area_replace": 2061.978,
+    "scan_flops": 36,
+    "area_stitch": 2061.978,
+    "cells_post": 191,
+    "stitch_ok": true,
+    "chains": 8,
+    "chain_lens": [
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     1
+    ],
+    "ports": "scan_enable_0,scan_in_0,scan_in_1,scan_in_2,scan_in_3,scan_in_4,scan_in_5,scan_in_6,scan_in_7",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     1
+    ],
+    "shared_scan_out": 8,
+    "cycles_compacted": 83,
+    "cycles_random8192": 49157,
+    "area_overhead_pct": 12.261577711211368
+   }
+  }
+ },
+ "mult8p": {
+  "atpg": {
+   "design": "mult8p",
+   "n_gates": 289,
+   "n_flops": 56,
+   "n_pi": 17,
+   "n_po": 16,
+   "n_faults": 1964,
+   "n_rand_patterns": 8192,
+   "rand_detected": 1964,
+   "rand_fc": 1.0,
+   "curve": [
+    [
+     1,
+     0.060590631364562116
+    ],
+    [
+     2,
+     0.07179226069246436
+    ],
+    [
+     4,
+     0.4088594704684318
+    ],
+    [
+     8,
+     0.705193482688391
+    ],
+    [
+     16,
+     0.8279022403258656
+    ],
+    [
+     32,
+     0.9088594704684317
+    ],
+    [
+     64,
+     0.9775967413441955
+    ],
+    [
+     128,
+     0.9913441955193483
+    ],
+    [
+     256,
+     0.9923625254582484
+    ],
+    [
+     512,
+     0.9979633401221996
+    ],
+    [
+     1024,
+     1.0
+    ],
+    [
+     2048,
+     1.0
+    ],
+    [
+     4096,
+     1.0
+    ],
+    [
+     8192,
+     1.0
+    ]
+   ],
+   "pat_first_detect": 53,
+   "pat_last_detect": 62,
+   "pat_greedy": 19,
+   "sat_patterns": 0,
+   "sat_detected": 0,
+   "untestable": 0,
+   "final_fc": 1.0,
+   "final_tc": 1.0,
+   "total_patterns_compacted": 19,
+   "validated": true,
+   "runtime_s": 3.7
+  },
+  "scan": {
+   "1": {
+    "area_pre": 3151.773,
+    "cells_pre": 345,
+    "flops": 56,
+    "area_replace": 3502.109,
+    "scan_flops": 56,
+    "area_stitch": 3502.109,
+    "cells_post": 345,
+    "stitch_ok": true,
+    "chains": 1,
+    "chain_lens": [
+     56
+    ],
+    "ports": "scan_enable_0,scan_in_0,scan_out_0",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     56
+    ],
+    "shared_scan_out": 0,
+    "cycles_compacted": 1139,
+    "cycles_random8192": 467000,
+    "area_overhead_pct": 11.115521327202174
+   },
+   "2": {
+    "area_pre": 3151.773,
+    "cells_pre": 345,
+    "flops": 56,
+    "area_replace": 3502.109,
+    "scan_flops": 56,
+    "area_stitch": 3502.109,
+    "cells_post": 345,
+    "stitch_ok": true,
+    "chains": 2,
+    "chain_lens": [
+     28,
+     28
+    ],
+    "ports": "scan_enable_0,scan_in_0,scan_out_0,scan_in_1,scan_out_1",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     28,
+     28
+    ],
+    "shared_scan_out": 0,
+    "cycles_compacted": 579,
+    "cycles_random8192": 237596,
+    "area_overhead_pct": 11.115521327202174
+   },
+   "4": {
+    "area_pre": 3151.773,
+    "cells_pre": 345,
+    "flops": 56,
+    "area_replace": 3502.109,
+    "scan_flops": 56,
+    "area_stitch": 3502.109,
+    "cells_post": 345,
+    "stitch_ok": true,
+    "chains": 4,
+    "chain_lens": [
+     14,
+     14,
+     14,
+     14
+    ],
+    "ports": "scan_enable_0,scan_in_0,scan_in_1,scan_out_1,scan_in_2,scan_out_2,scan_in_3,scan_out_3",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     14,
+     14,
+     14,
+     14
+    ],
+    "shared_scan_out": 1,
+    "cycles_compacted": 299,
+    "cycles_random8192": 122894,
+    "area_overhead_pct": 11.115521327202174
+   },
+   "8": {
+    "area_pre": 3151.773,
+    "cells_pre": 345,
+    "flops": 56,
+    "area_replace": 3502.109,
+    "scan_flops": 56,
+    "area_stitch": 3502.109,
+    "cells_post": 345,
+    "stitch_ok": true,
+    "chains": 8,
+    "chain_lens": [
+     7,
+     7,
+     7,
+     7,
+     7,
+     7,
+     7,
+     7
+    ],
+    "ports": "scan_enable_0,scan_in_0,scan_out_0,scan_in_1,scan_in_2,scan_in_3,scan_out_3,scan_in_4,scan_out_4,scan_in_5,scan_out_5,scan_in_6,scan_out_6,scan_in_7,scan_out_7",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     7,
+     7,
+     7,
+     7,
+     7,
+     7,
+     7,
+     7
+    ],
+    "shared_scan_out": 2,
+    "cycles_compacted": 159,
+    "cycles_random8192": 65543,
+    "area_overhead_pct": 11.115521327202174
+   }
+  }
+ },
+ "cmp32": {
+  "atpg": {
+   "design": "cmp32",
+   "n_gates": 193,
+   "n_flops": 67,
+   "n_pi": 65,
+   "n_po": 3,
+   "n_faults": 1324,
+   "n_rand_patterns": 8192,
+   "rand_detected": 644,
+   "rand_fc": 0.486404833836858,
+   "curve": [
+    [
+     1,
+     0.07930513595166164
+    ],
+    [
+     2,
+     0.09214501510574018
+    ],
+    [
+     4,
+     0.20090634441087613
+    ],
+    [
+     8,
+     0.3081570996978852
+    ],
+    [
+     16,
+     0.35725075528700906
+    ],
+    [
+     32,
+     0.3648036253776435
+    ],
+    [
+     64,
+     0.3821752265861027
+    ],
+    [
+     128,
+     0.39652567975830816
+    ],
+    [
+     256,
+     0.4131419939577039
+    ],
+    [
+     512,
+     0.4622356495468278
+    ],
+    [
+     1024,
+     0.4652567975830816
+    ],
+    [
+     2048,
+     0.4690332326283988
+    ],
+    [
+     4096,
+     0.48413897280966767
+    ],
+    [
+     8192,
+     0.486404833836858
+    ]
+   ],
+   "pat_first_detect": 48,
+   "pat_last_detect": 50,
+   "pat_greedy": 29,
+   "sat_patterns": 105,
+   "sat_detected": 680,
+   "untestable": 0,
+   "final_fc": 1.0,
+   "final_tc": 1.0,
+   "total_patterns_compacted": 134,
+   "validated": true,
+   "runtime_s": 1.8
+  },
+  "scan": {
+   "1": {
+    "area_pre": 2473.622,
+    "cells_pre": 260,
+    "flops": 67,
+    "area_replace": 2892.774,
+    "scan_flops": 67,
+    "area_stitch": 2892.774,
+    "cells_post": 260,
+    "stitch_ok": true,
+    "chains": 1,
+    "chain_lens": [
+     67
+    ],
+    "ports": "scan_enable_0,scan_in_0",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     67
+    ],
+    "shared_scan_out": 1,
+    "cycles_compacted": 9179,
+    "cycles_random8192": 557123,
+    "area_overhead_pct": 16.944868698612805
+   },
+   "2": {
+    "area_pre": 2473.622,
+    "cells_pre": 260,
+    "flops": 67,
+    "area_replace": 2892.774,
+    "scan_flops": 67,
+    "area_stitch": 2892.774,
+    "cells_post": 260,
+    "stitch_ok": true,
+    "chains": 2,
+    "chain_lens": [
+     34,
+     33
+    ],
+    "ports": "scan_enable_0,scan_in_0,scan_out_0,scan_in_1",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     34,
+     33
+    ],
+    "shared_scan_out": 1,
+    "cycles_compacted": 4724,
+    "cycles_random8192": 286754,
+    "area_overhead_pct": 16.944868698612805
+   },
+   "4": {
+    "area_pre": 2473.622,
+    "cells_pre": 260,
+    "flops": 67,
+    "area_replace": 2892.774,
+    "scan_flops": 67,
+    "area_stitch": 2892.774,
+    "cells_post": 260,
+    "stitch_ok": true,
+    "chains": 4,
+    "chain_lens": [
+     17,
+     17,
+     17,
+     16
+    ],
+    "ports": "scan_enable_0,scan_in_0,scan_out_0,scan_in_1,scan_out_1,scan_in_2,scan_out_2,scan_in_3",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     17,
+     17,
+     17,
+     16
+    ],
+    "shared_scan_out": 1,
+    "cycles_compacted": 2429,
+    "cycles_random8192": 147473,
+    "area_overhead_pct": 16.944868698612805
+   },
+   "8": {
+    "area_pre": 2473.622,
+    "cells_pre": 260,
+    "flops": 67,
+    "area_replace": 2892.774,
+    "scan_flops": 67,
+    "area_stitch": 2892.774,
+    "cells_post": 260,
+    "stitch_ok": true,
+    "chains": 8,
+    "chain_lens": [
+     9,
+     9,
+     9,
+     9,
+     9,
+     9,
+     9,
+     4
+    ],
+    "ports": "scan_enable_0,scan_in_0,scan_out_0,scan_in_1,scan_out_1,scan_in_2,scan_out_2,scan_in_3,scan_out_3,scan_in_4,scan_out_4,scan_in_5,scan_out_5,scan_in_6,scan_out_6,scan_in_7",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     9,
+     9,
+     9,
+     9,
+     9,
+     9,
+     9,
+     4
+    ],
+    "shared_scan_out": 1,
+    "cycles_compacted": 1349,
+    "cycles_random8192": 81929,
+    "area_overhead_pct": 16.944868698612805
+   }
+  }
+ },
+ "matchfsm": {
+  "atpg": {
+   "design": "matchfsm",
+   "n_gates": 66,
+   "n_flops": 29,
+   "n_pi": 2,
+   "n_po": 13,
+   "n_faults": 516,
+   "n_rand_patterns": 8192,
+   "rand_detected": 442,
+   "rand_fc": 0.8565891472868217,
+   "curve": [
+    [
+     1,
+     0.12015503875968993
+    ],
+    [
+     2,
+     0.1434108527131783
+    ],
+    [
+     4,
+     0.32945736434108525
+    ],
+    [
+     8,
+     0.48255813953488375
+    ],
+    [
+     16,
+     0.5484496124031008
+    ],
+    [
+     32,
+     0.5930232558139535
+    ],
+    [
+     64,
+     0.6201550387596899
+    ],
+    [
+     128,
+     0.7131782945736435
+    ],
+    [
+     256,
+     0.7325581395348837
+    ],
+    [
+     512,
+     0.7558139534883721
+    ],
+    [
+     1024,
+     0.7713178294573644
+    ],
+    [
+     2048,
+     0.7848837209302325
+    ],
+    [
+     4096,
+     0.810077519379845
+    ],
+    [
+     8192,
+     0.8565891472868217
+    ]
+   ],
+   "pat_first_detect": 59,
+   "pat_last_detect": 57,
+   "pat_greedy": 28,
+   "sat_patterns": 20,
+   "sat_detected": 74,
+   "untestable": 0,
+   "final_fc": 1.0,
+   "final_tc": 1.0,
+   "total_patterns_compacted": 48,
+   "validated": true,
+   "runtime_s": 0.9
+  },
+  "scan": {
+   "1": {
+    "area_pre": 977.187,
+    "cells_pre": 95,
+    "flops": 29,
+    "area_replace": 1158.611,
+    "scan_flops": 29,
+    "area_stitch": 1158.611,
+    "cells_post": 95,
+    "stitch_ok": true,
+    "chains": 1,
+    "chain_lens": [
+     29
+    ],
+    "ports": "scan_enable_0,scan_in_0",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     29
+    ],
+    "shared_scan_out": 1,
+    "cycles_compacted": 1469,
+    "cycles_random8192": 245789,
+    "area_overhead_pct": 18.56594490102714
+   },
+   "2": {
+    "area_pre": 977.187,
+    "cells_pre": 95,
+    "flops": 29,
+    "area_replace": 1158.611,
+    "scan_flops": 29,
+    "area_stitch": 1158.611,
+    "cells_post": 95,
+    "stitch_ok": true,
+    "chains": 2,
+    "chain_lens": [
+     15,
+     14
+    ],
+    "ports": "scan_enable_0,scan_in_0,scan_out_0,scan_in_1",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     15,
+     14
+    ],
+    "shared_scan_out": 1,
+    "cycles_compacted": 783,
+    "cycles_random8192": 131087,
+    "area_overhead_pct": 18.56594490102714
+   },
+   "4": {
+    "area_pre": 977.187,
+    "cells_pre": 95,
+    "flops": 29,
+    "area_replace": 1158.611,
+    "scan_flops": 29,
+    "area_stitch": 1158.611,
+    "cells_post": 95,
+    "stitch_ok": true,
+    "chains": 4,
+    "chain_lens": [
+     8,
+     8,
+     8,
+     5
+    ],
+    "ports": "scan_enable_0,scan_in_0,scan_out_0,scan_in_1,scan_out_1,scan_in_2,scan_in_3",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     8,
+     8,
+     8,
+     5
+    ],
+    "shared_scan_out": 2,
+    "cycles_compacted": 440,
+    "cycles_random8192": 73736,
+    "area_overhead_pct": 18.56594490102714
+   },
+   "8": {
+    "area_pre": 977.187,
+    "cells_pre": 95,
+    "flops": 29,
+    "area_replace": 1158.611,
+    "scan_flops": 29,
+    "area_stitch": 1158.611,
+    "cells_post": 95,
+    "stitch_ok": true,
+    "chains": 8,
+    "chain_lens": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     1
+    ],
+    "ports": "scan_enable_0,scan_in_0,scan_out_0,scan_in_1,scan_out_1,scan_in_2,scan_out_2,scan_in_3,scan_out_3,scan_in_4,scan_in_5,scan_in_6,scan_in_7",
+    "warn_clock": 0,
+    "chain_ok": true,
+    "chain_lens_check": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     1
+    ],
+    "shared_scan_out": 4,
+    "cycles_compacted": 244,
+    "cycles_random8192": 40964,
+    "area_overhead_pct": 18.56594490102714
+   }
+  }
+ }
+}

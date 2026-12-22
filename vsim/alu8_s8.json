@@ -1,0 +1,1 @@
+{"design": "alu8", "k": 8, "chains": 7, "Lmax": 4, "patterns": 64, "neg": false, "cycles": 324, "checks": 2368, "errors": 0}

@@ -1,0 +1,1 @@
+{"design": "matchfsm", "k": 8, "chains": 8, "Lmax": 4, "patterns": 64, "neg": false, "cycles": 324, "checks": 2688, "errors": 0}

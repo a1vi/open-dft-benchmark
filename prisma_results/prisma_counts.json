@@ -1,0 +1,44 @@
+{
+ "identified": 63750,
+ "duplicates": 2020,
+ "screened": 61730,
+ "excluded1": 61384,
+ "assessed": 346,
+ "excluded2": 4,
+ "included": 342,
+ "reasons2": {
+  "E3 safe-fault identification for functional safety; no test-generation/DFT/BIST content (stage-2 second look)": 1,
+  "E4 preprint duplicate of oa:W4417493458": 1,
+  "E4 duplicate of oa:W4410295854 (same title)": 1,
+  "E4 preprint duplicate of oa:W4393146437": 1
+ },
+ "by_db": {
+  "OpenAlex": 63484,
+  "arXiv": 10,
+  "IEEE Xplore": 256
+ },
+ "themes": {
+  "ATPG": 55,
+  "other": 14,
+  "ML for test": 68,
+  "in-field/functional self-test": 44,
+  "scan/DFT insertion": 52,
+  "test access/security": 49,
+  "fault simulation": 20,
+  "commercial comparison": 6,
+  "BIST": 34
+ },
+ "quality_scored": 342,
+ "quality_distribution": {
+  "5": 20,
+  "4": 77,
+  "2": 83,
+  "3": 80,
+  "1": 73,
+  "0": 9
+ },
+ "quality_basis": {
+  "abstract": 335,
+  "title only": 7
+ }
+}

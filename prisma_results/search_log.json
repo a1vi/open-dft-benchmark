@@ -1,0 +1,394 @@
+{
+ "run_started": "2026-12-11T20:57:20.738068+00:00",
+ "run_finished": "2026-12-11T21:12:02.907379+00:00",
+ "timestamp_basis": "First and last documented search or retrieval timestamps among the included database runs.",
+ "search_date_asia_dhaka": "2026-12-12",
+ "window": "2021-2026",
+ "status": "complete",
+ "databases_searched": [
+  "OpenAlex",
+  "arXiv",
+  "IEEE Xplore"
+ ],
+ "searches": [
+  {
+   "db": "OpenAlex",
+   "query_label": "Q1 ATPG + open tools",
+   "query": "ATPG AND (\"open-source\" OR \"open source\" OR OpenROAD OR Yosys OR Verilator OR OpenLane OR SKY130)",
+   "filters": "publication_year:2021-2026,language:en",
+   "hits": 364,
+   "retrieved": 364,
+   "status": "complete",
+   "method": "Basic paging, per_page=200, sort=publication_date:desc",
+   "retrieved_at": "2026-12-11T20:58:29.165936+00:00"
+  },
+  {
+   "db": "arXiv",
+   "query_label": "Q1 ATPG + open tools",
+   "query": "all:ATPG AND (all:\"open source\" OR all:OpenROAD OR all:Yosys OR all:Verilator)",
+   "filters": "2021 <= year of arXiv first submission <= 2026 (local filter)",
+   "hits": 3,
+   "retrieved": 2,
+   "urls": [
+    "https://export.arxiv.org/api/query?search_query=all%3AATPG+AND+%28all%3A%22open+source%22+OR+all%3AOpenROAD+OR+all%3AYosys+OR+all%3AVerilator%29&start=0&max_results=200&sortBy=submittedDate"
+   ],
+   "status": "complete",
+   "search_run_started": "2026-12-11T20:57:20.738068+00:00",
+   "search_run_finished": "2026-12-11T20:57:46.485877+00:00",
+   "method": "arXiv Atom API over HTTPS. All matching entries were fetched before filtering on first submission year.",
+   "language_filter": "None. English eligibility remains for reviewer assessment.",
+   "hits_before_year_filter": 3,
+   "excluded_by_year_filter": 1
+  },
+  {
+   "db": "OpenAlex",
+   "query_label": "Q2 scan insertion + open tools",
+   "query": "(\"scan chain\" OR \"scan insertion\" OR \"scan stitching\") AND (\"open-source\" OR \"open source\" OR OpenROAD OR Yosys OR OpenLane OR SKY130)",
+   "filters": "publication_year:2021-2026,language:en",
+   "hits": 319,
+   "retrieved": 319,
+   "status": "complete",
+   "method": "Basic paging, per_page=200, sort=publication_date:desc",
+   "retrieved_at": "2026-12-11T20:58:32.921553+00:00"
+  },
+  {
+   "db": "arXiv",
+   "query_label": "Q2 scan insertion + open tools",
+   "query": "all:\"scan chain\" AND (all:\"open source\" OR all:OpenROAD OR all:Yosys)",
+   "filters": "2021 <= year of arXiv first submission <= 2026 (local filter)",
+   "hits": 0,
+   "retrieved": 0,
+   "urls": [
+    "https://export.arxiv.org/api/query?search_query=all%3A%22scan+chain%22+AND+%28all%3A%22open+source%22+OR+all%3AOpenROAD+OR+all%3AYosys%29&start=0&max_results=200&sortBy=submittedDate"
+   ],
+   "status": "complete",
+   "search_run_started": "2026-12-11T20:57:20.738068+00:00",
+   "search_run_finished": "2026-12-11T20:57:46.485877+00:00",
+   "method": "arXiv Atom API over HTTPS. All matching entries were fetched before filtering on first submission year.",
+   "language_filter": "None. English eligibility remains for reviewer assessment.",
+   "hits_before_year_filter": 0,
+   "excluded_by_year_filter": 0
+  },
+  {
+   "db": "OpenAlex",
+   "query_label": "Q3 DFT + open tools",
+   "query": "(\"design for testability\" OR \"design-for-test\" OR \"design for test\" OR DFT) AND (\"open-source\" OR \"open source\" OR OpenROAD OR Yosys OR OpenLane)",
+   "filters": "publication_year:2021-2026,language:en",
+   "hits": 59413,
+   "retrieved": 59413,
+   "status": "complete",
+   "method": "Cursor paging, per_page=200, sort=publication_date:desc",
+   "pages": 298,
+   "first_page_retrieved_at": "2026-12-11T20:59:21.943411+00:00",
+   "retrieved_at": "2026-12-11T21:12:02.907379+00:00"
+  },
+  {
+   "db": "arXiv",
+   "query_label": "Q3 DFT + open tools",
+   "query": "all:\"design for testability\" AND (all:\"open source\" OR all:OpenROAD OR all:Yosys)",
+   "filters": "2021 <= year of arXiv first submission <= 2026 (local filter)",
+   "hits": 2,
+   "retrieved": 2,
+   "urls": [
+    "https://export.arxiv.org/api/query?search_query=all%3A%22design+for+testability%22+AND+%28all%3A%22open+source%22+OR+all%3AOpenROAD+OR+all%3AYosys%29&start=0&max_results=200&sortBy=submittedDate"
+   ],
+   "status": "complete",
+   "search_run_started": "2026-12-11T20:57:20.738068+00:00",
+   "search_run_finished": "2026-12-11T20:57:46.485877+00:00",
+   "method": "arXiv Atom API over HTTPS. All matching entries were fetched before filtering on first submission year.",
+   "language_filter": "None. English eligibility remains for reviewer assessment.",
+   "hits_before_year_filter": 2,
+   "excluded_by_year_filter": 0
+  },
+  {
+   "db": "OpenAlex",
+   "query_label": "Q4 BIST + open hardware",
+   "query": "(\"built-in self-test\" OR BIST OR LBIST OR MBIST) AND (\"open-source\" OR \"open source\" OR \"RISC-V\" OR OpenTitan OR SKY130)",
+   "filters": "publication_year:2021-2026,language:en",
+   "hits": 1185,
+   "retrieved": 1185,
+   "status": "complete",
+   "method": "Basic paging, per_page=200, sort=publication_date:desc",
+   "retrieved_at": "2026-12-11T20:58:46.609230+00:00"
+  },
+  {
+   "db": "arXiv",
+   "query_label": "Q4 BIST + open hardware",
+   "query": "all:\"built-in self-test\" AND (all:\"open source\" OR all:\"RISC-V\")",
+   "filters": "2021 <= year of arXiv first submission <= 2026 (local filter)",
+   "hits": 1,
+   "retrieved": 1,
+   "urls": [
+    "https://export.arxiv.org/api/query?search_query=all%3A%22built-in+self-test%22+AND+%28all%3A%22open+source%22+OR+all%3A%22RISC-V%22%29&start=0&max_results=200&sortBy=submittedDate"
+   ],
+   "status": "complete",
+   "search_run_started": "2026-12-11T20:57:20.738068+00:00",
+   "search_run_finished": "2026-12-11T20:57:46.485877+00:00",
+   "method": "arXiv Atom API over HTTPS. All matching entries were fetched before filtering on first submission year.",
+   "language_filter": "None. English eligibility remains for reviewer assessment.",
+   "hits_before_year_filter": 1,
+   "excluded_by_year_filter": 0
+  },
+  {
+   "db": "OpenAlex",
+   "query_label": "Q5 fault simulation / test generation tools",
+   "query": "(\"fault simulation\" OR \"test pattern generation\" OR \"fault simulator\") AND (\"open-source\" OR \"open source\" OR Verilator OR Yosys OR \"SAT solver\")",
+   "filters": "publication_year:2021-2026,language:en",
+   "hits": 1076,
+   "retrieved": 1076,
+   "status": "complete",
+   "method": "Basic paging, per_page=200, sort=publication_date:desc",
+   "retrieved_at": "2026-12-11T20:59:01.317783+00:00"
+  },
+  {
+   "db": "arXiv",
+   "query_label": "Q5 fault simulation / test generation tools",
+   "query": "all:\"test pattern generation\" AND (all:\"open source\" OR all:Verilator OR all:Yosys)",
+   "filters": "2021 <= year of arXiv first submission <= 2026 (local filter)",
+   "hits": 3,
+   "retrieved": 2,
+   "urls": [
+    "https://export.arxiv.org/api/query?search_query=all%3A%22test+pattern+generation%22+AND+%28all%3A%22open+source%22+OR+all%3AVerilator+OR+all%3AYosys%29&start=0&max_results=200&sortBy=submittedDate"
+   ],
+   "status": "complete",
+   "search_run_started": "2026-12-11T20:57:20.738068+00:00",
+   "search_run_finished": "2026-12-11T20:57:46.485877+00:00",
+   "method": "arXiv Atom API over HTTPS. All matching entries were fetched before filtering on first submission year.",
+   "language_filter": "None. English eligibility remains for reviewer assessment.",
+   "hits_before_year_filter": 3,
+   "excluded_by_year_filter": 1
+  },
+  {
+   "db": "OpenAlex",
+   "query_label": "Q6 commercial vs open DFT",
+   "query": "(TestMAX OR Tessent OR \"DFT Compiler\" OR TetraMAX OR \"Modus DFT\") AND (ATPG OR \"scan chain\" OR \"scan insertion\")",
+   "filters": "publication_year:2021-2026,language:en",
+   "hits": 143,
+   "retrieved": 143,
+   "status": "complete",
+   "method": "Basic paging, per_page=200, sort=publication_date:desc",
+   "retrieved_at": "2026-12-11T20:58:25.709342+00:00"
+  },
+  {
+   "db": "arXiv",
+   "query_label": "Q6 commercial vs open DFT",
+   "query": "all:ATPG AND (all:Tessent OR all:TestMAX OR all:\"DFT Compiler\")",
+   "filters": "2021 <= year of arXiv first submission <= 2026 (local filter)",
+   "hits": 0,
+   "retrieved": 0,
+   "urls": [
+    "https://export.arxiv.org/api/query?search_query=all%3AATPG+AND+%28all%3ATessent+OR+all%3ATestMAX+OR+all%3A%22DFT+Compiler%22%29&start=0&max_results=200&sortBy=submittedDate"
+   ],
+   "status": "complete",
+   "search_run_started": "2026-12-11T20:57:20.738068+00:00",
+   "search_run_finished": "2026-12-11T20:57:46.485877+00:00",
+   "method": "arXiv Atom API over HTTPS. All matching entries were fetched before filtering on first submission year.",
+   "language_filter": "None. English eligibility remains for reviewer assessment.",
+   "hits_before_year_filter": 0,
+   "excluded_by_year_filter": 0
+  },
+  {
+   "db": "OpenAlex",
+   "query_label": "Q7 test and security / ML with scan",
+   "query": "(ATPG OR \"scan chain\") AND (\"machine learning\" OR \"reinforcement learning\" OR \"large language model\" OR \"hardware Trojan\" OR \"scan-based attack\")",
+   "filters": "publication_year:2021-2026,language:en",
+   "hits": 984,
+   "retrieved": 984,
+   "status": "complete",
+   "method": "Basic paging, per_page=200, sort=publication_date:desc",
+   "retrieved_at": "2026-12-11T20:59:13.478263+00:00"
+  },
+  {
+   "db": "arXiv",
+   "query_label": "Q7 test and security / ML with scan",
+   "query": "all:ATPG AND (all:\"machine learning\" OR all:\"large language model\")",
+   "filters": "2021 <= year of arXiv first submission <= 2026 (local filter)",
+   "hits": 3,
+   "retrieved": 3,
+   "urls": [
+    "https://export.arxiv.org/api/query?search_query=all%3AATPG+AND+%28all%3A%22machine+learning%22+OR+all%3A%22large+language+model%22%29&start=0&max_results=200&sortBy=submittedDate"
+   ],
+   "status": "complete",
+   "search_run_started": "2026-12-11T20:57:20.738068+00:00",
+   "search_run_finished": "2026-12-11T20:57:46.485877+00:00",
+   "method": "arXiv Atom API over HTTPS. All matching entries were fetched before filtering on first submission year.",
+   "language_filter": "None. English eligibility remains for reviewer assessment.",
+   "hits_before_year_filter": 3,
+   "excluded_by_year_filter": 0
+  },
+  {
+   "db": "IEEE Xplore",
+   "query_label": "Q1 ATPG + open tools",
+   "query": "((\"All Metadata\":\"ATPG\") AND (\"All Metadata\":\"open-source\" OR \"All Metadata\":\"open source\" OR \"All Metadata\":\"OpenROAD\" OR \"All Metadata\":\"Yosys\" OR \"All Metadata\":\"Verilator\" OR \"All Metadata\":\"OpenLane\" OR \"All Metadata\":\"SKY130\"))",
+   "filters": "Publication Year 2021-2026 inclusive",
+   "hits": 14,
+   "retrieved": 14,
+   "retrieved_at_utc": "2026-12-11T20:58:54.338000Z",
+   "source_url": "https://ieeexplore.ieee.org/search/searchresult.jsp?action=search&matchBoolean=true&queryText=%28%28%22All+Metadata%22%3A%22ATPG%22%29+AND+%28%22All+Metadata%22%3A%22open-source%22+OR+%22All+Metadata%22%3A%22open+source%22+OR+%22All+Metadata%22%3A%22OpenROAD%22+OR+%22All+Metadata%22%3A%22Yosys%22+OR+%22All+Metadata%22%3A%22Verilator%22+OR+%22All+Metadata%22%3A%22OpenLane%22+OR+%22All+Metadata%22%3A%22SKY130%22%29%29&highlight=true&returnFacets=ALL&returnType=SEARCH&matchPubs=true&ranges=2021_2026_Year",
+   "fields_searched": "All Metadata",
+   "language_filter": "None. English eligibility remains for reviewer assessment.",
+   "export_method": "IEEE Xplore Command Search with publication year filter, all results selected, RIS citation and abstract export converted to CSV",
+   "source_file": "IEEE Xplore Citation RIS Download 2026.12.12.2.58.53.ris",
+   "source_sha256": "c0eddb79e74745f233f85225e2e213d6e5c9aa6bc9f2a049ed28ee98b5119d12",
+   "retrieved_at": "2026-12-11T20:58:54.338000Z",
+   "status": "complete",
+   "search_run_started": "2026-12-11T20:58:54.338000Z",
+   "search_run_finished": "2026-12-11T21:01:55.889274Z"
+  },
+  {
+   "db": "IEEE Xplore",
+   "query_label": "Q2 scan insertion + open tools",
+   "query": "((\"All Metadata\":\"scan chain\" OR \"All Metadata\":\"scan insertion\" OR \"All Metadata\":\"scan stitching\") AND (\"All Metadata\":\"open-source\" OR \"All Metadata\":\"open source\" OR \"All Metadata\":\"OpenROAD\" OR \"All Metadata\":\"Yosys\" OR \"All Metadata\":\"OpenLane\" OR \"All Metadata\":\"SKY130\"))",
+   "filters": "Publication Year 2021-2026 inclusive",
+   "hits": 7,
+   "retrieved": 7,
+   "retrieved_at_utc": "2026-12-11T20:59:32.410640Z",
+   "source_url": "https://ieeexplore.ieee.org/search/searchresult.jsp?action=search&matchBoolean=true&queryText=%28%28%22All+Metadata%22%3A%22scan+chain%22+OR+%22All+Metadata%22%3A%22scan+insertion%22+OR+%22All+Metadata%22%3A%22scan+stitching%22%29+AND+%28%22All+Metadata%22%3A%22open-source%22+OR+%22All+Metadata%22%3A%22open+source%22+OR+%22All+Metadata%22%3A%22OpenROAD%22+OR+%22All+Metadata%22%3A%22Yosys%22+OR+%22All+Metadata%22%3A%22OpenLane%22+OR+%22All+Metadata%22%3A%22SKY130%22%29%29&highlight=true&returnFacets=ALL&returnType=SEARCH&matchPubs=true&ranges=2021_2026_Year",
+   "fields_searched": "All Metadata",
+   "language_filter": "None. English eligibility remains for reviewer assessment.",
+   "export_method": "IEEE Xplore Command Search with publication year filter, all results selected, RIS citation and abstract export converted to CSV",
+   "source_file": "IEEE Xplore Citation RIS Download 2026.12.12.2.59.32.ris",
+   "source_sha256": "0b61e0475c1c5a4f9c9e66964fd538afcb65a6e5f15b64a4f69de223bca55ae5",
+   "retrieved_at": "2026-12-11T20:59:32.410640Z",
+   "status": "complete",
+   "search_run_started": "2026-12-11T20:58:54.338000Z",
+   "search_run_finished": "2026-12-11T21:01:55.889274Z"
+  },
+  {
+   "db": "IEEE Xplore",
+   "query_label": "Q3 DFT + open tools",
+   "query": "((\"All Metadata\":\"design for testability\" OR \"All Metadata\":\"design-for-test\" OR \"All Metadata\":\"design for test\" OR \"All Metadata\":\"DFT\") AND (\"All Metadata\":\"open-source\" OR \"All Metadata\":\"open source\" OR \"All Metadata\":\"OpenROAD\" OR \"All Metadata\":\"Yosys\" OR \"All Metadata\":\"OpenLane\"))",
+   "filters": "Publication Year 2021-2026 inclusive",
+   "hits": 53,
+   "retrieved": 53,
+   "retrieved_at_utc": "2026-12-11T21:00:02.353529Z",
+   "source_url": "https://ieeexplore.ieee.org/search/searchresult.jsp?action=search&matchBoolean=true&queryText=%28%28%22All+Metadata%22%3A%22design+for+testability%22+OR+%22All+Metadata%22%3A%22design-for-test%22+OR+%22All+Metadata%22%3A%22design+for+test%22+OR+%22All+Metadata%22%3A%22DFT%22%29+AND+%28%22All+Metadata%22%3A%22open-source%22+OR+%22All+Metadata%22%3A%22open+source%22+OR+%22All+Metadata%22%3A%22OpenROAD%22+OR+%22All+Metadata%22%3A%22Yosys%22+OR+%22All+Metadata%22%3A%22OpenLane%22%29%29&highlight=true&returnFacets=ALL&returnType=SEARCH&matchPubs=true&ranges=2021_2026_Year",
+   "fields_searched": "All Metadata",
+   "language_filter": "None. English eligibility remains for reviewer assessment.",
+   "export_method": "IEEE Xplore Command Search with publication year filter, all results selected, RIS citation and abstract export converted to CSV",
+   "source_file": "IEEE Xplore Citation RIS Download 2026.12.12.3.0.1.ris",
+   "source_sha256": "702133bd404f9e10d6c533fb96a0a8f57c78bdf0cca128267adc375f1824d8c2",
+   "retrieved_at": "2026-12-11T21:00:02.353529Z",
+   "status": "complete",
+   "search_run_started": "2026-12-11T20:58:54.338000Z",
+   "search_run_finished": "2026-12-11T21:01:55.889274Z"
+  },
+  {
+   "db": "IEEE Xplore",
+   "query_label": "Q4 BIST + open hardware",
+   "query": "((\"All Metadata\":\"built-in self-test\" OR \"All Metadata\":\"BIST\" OR \"All Metadata\":\"LBIST\" OR \"All Metadata\":\"MBIST\") AND (\"All Metadata\":\"open-source\" OR \"All Metadata\":\"open source\" OR \"All Metadata\":\"RISC-V\" OR \"All Metadata\":\"OpenTitan\" OR \"All Metadata\":\"SKY130\"))",
+   "filters": "Publication Year 2021-2026 inclusive",
+   "hits": 29,
+   "retrieved": 29,
+   "retrieved_at_utc": "2026-12-11T21:00:32.649050Z",
+   "source_url": "https://ieeexplore.ieee.org/search/searchresult.jsp?action=search&matchBoolean=true&queryText=%28%28%22All+Metadata%22%3A%22built-in+self-test%22+OR+%22All+Metadata%22%3A%22BIST%22+OR+%22All+Metadata%22%3A%22LBIST%22+OR+%22All+Metadata%22%3A%22MBIST%22%29+AND+%28%22All+Metadata%22%3A%22open-source%22+OR+%22All+Metadata%22%3A%22open+source%22+OR+%22All+Metadata%22%3A%22RISC-V%22+OR+%22All+Metadata%22%3A%22OpenTitan%22+OR+%22All+Metadata%22%3A%22SKY130%22%29%29&highlight=true&returnFacets=ALL&returnType=SEARCH&matchPubs=true&ranges=2021_2026_Year",
+   "fields_searched": "All Metadata",
+   "language_filter": "None. English eligibility remains for reviewer assessment.",
+   "export_method": "IEEE Xplore Command Search with publication year filter, all results selected, RIS citation and abstract export converted to CSV",
+   "source_file": "IEEE Xplore Citation RIS Download 2026.12.12.3.0.32.ris",
+   "source_sha256": "326bed8fbe641f38e1995b73fe2c36daa2a95688a4c63cf43a24af0b6e82cd35",
+   "retrieved_at": "2026-12-11T21:00:32.649050Z",
+   "status": "complete",
+   "search_run_started": "2026-12-11T20:58:54.338000Z",
+   "search_run_finished": "2026-12-11T21:01:55.889274Z"
+  },
+  {
+   "db": "IEEE Xplore",
+   "query_label": "Q5 fault simulation / test generation tools",
+   "query": "((\"All Metadata\":\"fault simulation\" OR \"All Metadata\":\"test pattern generation\" OR \"All Metadata\":\"fault simulator\") AND (\"All Metadata\":\"open-source\" OR \"All Metadata\":\"open source\" OR \"All Metadata\":\"Verilator\" OR \"All Metadata\":\"Yosys\" OR \"All Metadata\":\"SAT solver\"))",
+   "filters": "Publication Year 2021-2026 inclusive",
+   "hits": 64,
+   "retrieved": 64,
+   "retrieved_at_utc": "2026-12-11T21:01:16.818365Z",
+   "source_url": "https://ieeexplore.ieee.org/search/searchresult.jsp?action=search&matchBoolean=true&queryText=%28%28%22All+Metadata%22%3A%22fault+simulation%22+OR+%22All+Metadata%22%3A%22test+pattern+generation%22+OR+%22All+Metadata%22%3A%22fault+simulator%22%29+AND+%28%22All+Metadata%22%3A%22open-source%22+OR+%22All+Metadata%22%3A%22open+source%22+OR+%22All+Metadata%22%3A%22Verilator%22+OR+%22All+Metadata%22%3A%22Yosys%22+OR+%22All+Metadata%22%3A%22SAT+solver%22%29%29&highlight=true&returnFacets=ALL&returnType=SEARCH&matchPubs=true&ranges=2021_2026_Year",
+   "fields_searched": "All Metadata",
+   "language_filter": "None. English eligibility remains for reviewer assessment.",
+   "export_method": "IEEE Xplore Command Search with publication year filter, all results selected, RIS citation and abstract export converted to CSV",
+   "source_file": "IEEE Xplore Citation RIS Download 2026.12.12.3.1.16.ris",
+   "source_sha256": "877674264ee97c691c8796cf8913cae348d04714fcce325105821501c5c7cdb1",
+   "retrieved_at": "2026-12-11T21:01:16.818365Z",
+   "status": "complete",
+   "search_run_started": "2026-12-11T20:58:54.338000Z",
+   "search_run_finished": "2026-12-11T21:01:55.889274Z"
+  },
+  {
+   "db": "IEEE Xplore",
+   "query_label": "Q6 commercial vs open DFT",
+   "query": "((\"All Metadata\":\"TestMAX\" OR \"All Metadata\":\"Tessent\" OR \"All Metadata\":\"DFT Compiler\" OR \"All Metadata\":\"TetraMAX\" OR \"All Metadata\":\"Modus DFT\") AND (\"All Metadata\":\"ATPG\" OR \"All Metadata\":\"scan chain\" OR \"All Metadata\":\"scan insertion\"))",
+   "filters": "Publication Year 2021-2026 inclusive",
+   "hits": 9,
+   "retrieved": 9,
+   "retrieved_at_utc": "2026-12-11T21:01:28.047993Z",
+   "source_url": "https://ieeexplore.ieee.org/search/searchresult.jsp?action=search&matchBoolean=true&queryText=%28%28%22All+Metadata%22%3A%22TestMAX%22+OR+%22All+Metadata%22%3A%22Tessent%22+OR+%22All+Metadata%22%3A%22DFT+Compiler%22+OR+%22All+Metadata%22%3A%22TetraMAX%22+OR+%22All+Metadata%22%3A%22Modus+DFT%22%29+AND+%28%22All+Metadata%22%3A%22ATPG%22+OR+%22All+Metadata%22%3A%22scan+chain%22+OR+%22All+Metadata%22%3A%22scan+insertion%22%29%29&highlight=true&returnFacets=ALL&returnType=SEARCH&matchPubs=true&ranges=2021_2026_Year",
+   "fields_searched": "All Metadata",
+   "language_filter": "None. English eligibility remains for reviewer assessment.",
+   "export_method": "IEEE Xplore Command Search with publication year filter, all results selected, RIS citation and abstract export converted to CSV",
+   "source_file": "IEEE Xplore Citation RIS Download 2026.12.12.3.1.27.ris",
+   "source_sha256": "d8d9f0e29656fb590dfa0fc553d9488f88e3e153f7d4225ac84a7579a3bc138f",
+   "retrieved_at": "2026-12-11T21:01:28.047993Z",
+   "status": "complete",
+   "search_run_started": "2026-12-11T20:58:54.338000Z",
+   "search_run_finished": "2026-12-11T21:01:55.889274Z"
+  },
+  {
+   "db": "IEEE Xplore",
+   "query_label": "Q7 test and security / ML with scan",
+   "query": "((\"All Metadata\":\"ATPG\" OR \"All Metadata\":\"scan chain\") AND (\"All Metadata\":\"machine learning\" OR \"All Metadata\":\"reinforcement learning\" OR \"All Metadata\":\"large language model\" OR \"All Metadata\":\"hardware Trojan\" OR \"All Metadata\":\"scan-based attack\"))",
+   "filters": "Publication Year 2021-2026 inclusive",
+   "hits": 80,
+   "retrieved": 80,
+   "retrieved_at_utc": "2026-12-11T21:01:55.889274Z",
+   "source_url": "https://ieeexplore.ieee.org/search/searchresult.jsp?action=search&matchBoolean=true&queryText=%28%28%22All+Metadata%22%3A%22ATPG%22+OR+%22All+Metadata%22%3A%22scan+chain%22%29+AND+%28%22All+Metadata%22%3A%22machine+learning%22+OR+%22All+Metadata%22%3A%22reinforcement+learning%22+OR+%22All+Metadata%22%3A%22large+language+model%22+OR+%22All+Metadata%22%3A%22hardware+Trojan%22+OR+%22All+Metadata%22%3A%22scan-based+attack%22%29%29&highlight=true&returnFacets=ALL&returnType=SEARCH&matchPubs=true&ranges=2021_2026_Year",
+   "fields_searched": "All Metadata",
+   "language_filter": "None. English eligibility remains for reviewer assessment.",
+   "export_method": "IEEE Xplore Command Search with publication year filter, all results selected, RIS citation and abstract export converted to CSV",
+   "source_file": "IEEE Xplore Citation RIS Download 2026.12.12.3.1.55.ris",
+   "source_sha256": "3fcf4a330d3e38a0ea0665a892e3681eaa6bb4696732689f52df3b13022f0fb3",
+   "retrieved_at": "2026-12-11T21:01:55.889274Z",
+   "status": "complete",
+   "search_run_started": "2026-12-11T20:58:54.338000Z",
+   "search_run_finished": "2026-12-11T21:01:55.889274Z"
+  }
+ ],
+ "count_basis": "records_identified counts retrieved records in the year window, including repeated retrievals across queries and databases.",
+ "deduplication": "DOI first, then the normalized title and year for nonempty normalized titles. When title normalization yields an empty string, compare source database and record ID instead of comparing year alone. Retain the first matching record and all contributing database/query labels.",
+ "deduplication_adjustment": {
+  "reason": "The original kit treats records without a usable normalized title from the same year as title matches. The corrected comparison retains separate records with different IDs unless DOI matches.",
+  "records_after_dedup_with_unmodified_kit": 61678,
+  "raw_records_with_empty_normalized_title": 58
+ },
+ "optional_database_access": [
+  {
+   "db": "Scopus",
+   "status": "unavailable",
+   "reason": "Only Scopus Preview was accessible. Document search and export required access that was unavailable in this session."
+  },
+  {
+   "db": "Web of Science",
+   "status": "unavailable",
+   "reason": "The document search redirected to sign-in. No authenticated database session or search export was available."
+  },
+  {
+   "db": "IEEE Xplore",
+   "status": "included",
+   "method": "Searched All Metadata with the year filter. Exported citations and abstracts as RIS for each query and converted to CSV. Every query's exported record count matched its reported hit count."
+  }
+ ],
+ "records_identified": 63750,
+ "duplicates_removed": 2020,
+ "records_after_dedup": 61730,
+ "compact_encoding": {
+  "id_prefix": {
+   "oa:": "https://openalex.org/"
+  },
+  "auto_flag": {
+   "no_kw": "no test keyword in title/abstract (abstract omitted to stay under 30 MB)"
+  },
+  "found_by_db": {
+   "OpenAlex": "OA",
+   "IEEE Xplore": "IEEE",
+   "arXiv": "arXiv"
+  },
+  "found_by_query": "Q1..Q7 correspond to query_label prefixes in searches"
+ }
+}

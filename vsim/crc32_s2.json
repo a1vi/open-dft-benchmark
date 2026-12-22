@@ -1,0 +1,1 @@
+{"design": "crc32", "k": 2, "chains": 2, "Lmax": 18, "patterns": 64, "neg": false, "cycles": 1234, "checks": 4608, "errors": 0}
