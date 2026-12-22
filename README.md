@@ -2,7 +2,7 @@
 
 Code and compact results for the systematic review and benchmark of scan insertion, automatic test pattern generation (ATPG) and fault simulation by Md. Atair Rahman Alvi, BRAC University.
 
-Use the version-specific **Zenodo DOI** for citations. This [GitHub repository](https://github.com/a1vi/open-dft-benchmark) tracks ongoing work. The full reproduction package, `zenodo_upload.zip`, also contains the RTL, netlists, exported patterns, synthesis logs, figures and screening tables. These files are excluded from Git.
+**Cite [version v1.0 on Zenodo](https://doi.org/10.5281/zenodo.25532360)** (DOI `10.5281/zenodo.25532360`) for the results in the paper. This [GitHub repository](https://github.com/a1vi/open-dft-benchmark) tracks ongoing work. The full reproduction package, `zenodo_upload.zip`, also contains the RTL, netlists, exported patterns, synthesis logs, figures and screening tables. These files are excluded from Git.
 
 ## Check the results with Python
 
