@@ -1,0 +1,25 @@
+{
+  "title": "Design for Testability in Open-Source Chip Design Flows: Benchmark and Systematic Review",
+  "creators": [
+    {
+      "name": "Alvi, Md. Atair Rahman",
+      "affiliation": "Department of Electrical and Electronic Engineering, BRAC University, Dhaka, Bangladesh"
+    }
+  ],
+  "description": "<p>Software and compact results for a benchmark of scan insertion, automatic test pattern generation (ATPG) and fault simulation in open-source chip design flows. The scripts cover seven benchmark designs, ISCAS'89 circuits and two RISC-V cores. The review materials document the search and screening of 61,730 records and the inclusion of 342 studies.</p><p>The README describes the inputs, dependencies, validation checks and limits of the supplied data. CC BY 4.0 applies to the original material. Third-party material retains its own terms.</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "design for testability",
+    "ATPG",
+    "scan insertion",
+    "fault simulation",
+    "OpenROAD",
+    "Yosys",
+    "Verilator",
+    "SKY130",
+    "systematic review",
+    "PRISMA"
+  ]
+}
